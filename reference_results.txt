@@ -1,0 +1,19 @@
+PASS: scalar confidence, speed cap, wheel conversion, braking; arbiter finite and bounded on 10201 grid points.
+Arbiter monotonicity violations (>1e-6): 1275 of 10100
+Largest one-step increase: 0.00416826; threat=0.39, confidence 0.25 -> 0.26, alpha 0.62079513 -> 0.62496339
+Raw threat violations (>1e-6): 1275
+Corrected confidence violations: 0
+Corrected threat violations: 0
+Max correction: 0.04531637; mean: 0.00752642
+PASS: interpolated surface on 201 x 201 grid.
+Scope: independent Python numerical reference, NOT MATLAB execution or navigation experiments.
+PASS: compensated center ray, clear candidate, rejected unknown and near-obstacle maneuvers (independent Python checks only).
+PASS: wedge envelope contains angular samples (100 cases), dynamic expansion, interval clearance.
+Independent Python numerical checks only; not MATLAB or navigation evidence.
+
+Independent approximate Python clean-pilot replay (after recovery extension; NOT MATLAB results):
+empty goal 13.4 [1.529 0.    0.   ] inf {'unknown': 1, 'waiting': 1, 'candidate': 130, 'goal': 2}
+offset goal 17.9 [ 1.53  -0.015  0.188] 0.1512 {'unknown': 1, 'waiting': 1, 'candidate': 175, 'goal': 2}
+blocking goal 18.8 [ 1.538  0.038 -0.57 ] 0.1466 {'unknown': 1, 'waiting': 1, 'candidate': 184, 'goal': 2}
+crossing goal 20.3 [ 1.528 -0.004  0.04 ] 0.0061 {'unknown': 1, 'waiting': 2, 'candidate': 158, 'no candidate': 40, 'goal': 2}
+approaching goal 20.8 [ 1.53  -0.02   0.307] 0.1481 {'unknown': 1, 'waiting': 1, 'candidate': 204, 'goal': 2}
